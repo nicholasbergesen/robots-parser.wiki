@@ -8,8 +8,8 @@
 
 ## Example Snippets
 - Loading robots.txt
-  <code>
+<code>
 
-    IRobots robots = new Robots(websiteUri: "https://websiteurl.com", userAgent: "my custom user agent");
-    await robots.Load();
-  </code>
+IRobots robots = new Robots(websiteUri: "https://websiteurl.com", userAgent: "my custom user agent");
+await robots.Load();
+</code>
