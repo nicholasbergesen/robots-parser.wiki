@@ -9,5 +9,7 @@
 ## Basic Usage
  - Create typed object from robots.txt by either providing a robots string or loading directly from a URL.
 
-`IRobots robots = new Robots(websiteUri: "https://websiteurl.com", userAgent: "my custom user agent");`
-`await robots.Load();`
+<code>
+`IRobots robots = new Robots(websiteUri: "https://websiteurl.com", userAgent: "my custom user agent");
+ await robots.Load();`
+</code>
