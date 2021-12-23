@@ -6,7 +6,7 @@
 - Install-Package RobotsSharpParser -Version 2.0.0
 - dotnet add package RobotsSharpParser --version 2.0.0
 
-## Example Snippets
+### Example Snippets
 - Loading robots.txt
 
 <code>
