@@ -8,24 +8,29 @@
 
 ## Example Snippets
 ### Loading robots.txt
-`IRobots robots = new Robots(websiteUri: "https://websiteurl.com", userAgent: "my custom user agent");`
-`await robots.Load();`
+```
+IRobots robots = new Robots(websiteUri: "https://websiteurl.com", userAgent: "my custom user agent");
+await robots.Load();
+```
 
 ### Display robots info
-`foreach (var userAgent in robots.UserAgents)`
-`{`
-    `System.Console.WriteLine(userAgent.Name);`
-    `System.Console.WriteLine($"Allowed: {string.Join(',', userAgent.Allowed)}");`
-    `System.Console.WriteLine($"Dis-Allowed: {string.Join(',', userAgent.Disallowed)}");`
-    `System.Console.WriteLine($"Crawldelay: {userAgent.Crawldelay}");`
-    `System.Console.WriteLine(Environment.NewLine);`
-`}`
-`System.Console.WriteLine($"Sitemaps: {string.Join(',', robots.Sitemaps)}");`
+```
+foreach (var userAgent in robots.UserAgents)
+{
+    System.Console.WriteLine(userAgent.Name);
+    System.Console.WriteLine($"Allowed: {string.Join(',', userAgent.Allowed)}");
+    System.Console.WriteLine($"Dis-Allowed: {string.Join(',', userAgent.Disallowed)}");
+    System.Console.WriteLine($"Crawldelay: {userAgent.Crawldelay}");
+    System.Console.WriteLine(Environment.NewLine);
+}
+System.Console.WriteLine($"Sitemaps: {string.Join(',', robots.Sitemaps)}");
+```
 
 ### Get Sitemap Urls
-`var sitemaps = await robots.GetSitemapIndexes();`
-`foreach (var sitemap in sitemaps)`
-`{`
-    `var urls = await robots.GetUrls(sitemap);`
-`}`
-
+```
+var sitemaps = await robots.GetSitemapIndexes();
+foreach (var sitemap in sitemaps)
+{
+    var urls = await robots.GetUrls(sitemap);
+}
+```
