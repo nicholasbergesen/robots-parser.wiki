@@ -7,7 +7,7 @@
 - dotnet add package RobotsSharpParser --version 2.0.0
 
 ## Example Snippets
-###Loading robots.txt
+### Loading robots.txt
 <code>
 
     IRobots robots = new Robots(websiteUri: "https://websiteurl.com", userAgent: "my custom user agent");
@@ -15,7 +15,7 @@
 
 </code>
 
-###Display robots info
+### Display robots info
 <code>
 
 foreach (var userAgent in robots.UserAgents)
@@ -30,7 +30,7 @@ System.Console.WriteLine($"Sitemaps: {string.Join(',', robots.Sitemaps)}");
 
 </code>
 
-###Get Sitemap Urls
+### Get Sitemap Urls
 <code>
 
 var sitemaps = await robots.GetSitemapIndexes();
