@@ -7,13 +7,13 @@
 - dotnet add package RobotsSharpParser --version 2.0.0
 
 ## Example Snippets
-### Loading robots.txt
+### Load robots.txt
 ```
 IRobots robots = new Robots(websiteUri: "https://websiteurl.com", userAgent: "my custom user agent");
 await robots.Load();
 ```
 
-### Display robots info
+### Get robots info
 ```
 foreach (var userAgent in robots.UserAgents)
 {
